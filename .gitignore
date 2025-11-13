@@ -1,0 +1,29 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code settings
+.claude/
+
+# Development files
+*.log
+*.tmp
+temp/
+dist/
+build/
+
+# Node modules (if added later)
+node_modules/
+package-lock.json
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup

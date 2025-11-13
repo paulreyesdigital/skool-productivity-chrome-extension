@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skool Productivity Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Skool Productivity</h1>
+      <p class="subtitle">Focus on what matters</p>
+    </header>
+
+    <main>
+      <div class="setting-group">
+        <div class="setting-item">
+          <label class="toggle-label">
+            <input type="checkbox" id="hideLikes" class="toggle-input">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Hide Like Counts</span>
+          </label>
+          <p class="setting-description">Remove like counts from posts</p>
+        </div>
+
+        <div class="setting-item">
+          <label class="toggle-label">
+            <input type="checkbox" id="hideComments" class="toggle-input">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Hide Comment Counts</span>
+          </label>
+          <p class="setting-description">Remove comment counts from posts</p>
+        </div>
+
+        <div class="setting-item">
+          <label class="toggle-label">
+            <input type="checkbox" id="hideNotifications" class="toggle-input">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Hide Notification Badge</span>
+          </label>
+          <p class="setting-description">Remove notification indicator</p>
+        </div>
+
+        <div class="setting-item">
+          <label class="toggle-label">
+            <input type="checkbox" id="hidePosts" class="toggle-input">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Hide Community Posts</span>
+          </label>
+          <p class="setting-description">Hide all posts in community feed</p>
+        </div>
+
+        <div class="setting-item">
+          <label class="toggle-label">
+            <input type="checkbox" id="hidePagination" class="toggle-input">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Hide Pagination</span>
+          </label>
+          <p class="setting-description">Remove bottom page navigation</p>
+        </div>
+
+        <div class="setting-item">
+          <label class="toggle-label">
+            <input type="checkbox" id="hideMessages" class="toggle-input">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Hide Messages Button</span>
+          </label>
+          <p class="setting-description">Remove chat/messages button</p>
+        </div>
+
+        <div class="setting-item">
+          <label class="toggle-label">
+            <input type="checkbox" id="hideFilters" class="toggle-input">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Hide Filter Chips</span>
+          </label>
+          <p class="setting-description">Hide filter chips above posts</p>
+        </div>
+
+        <div class="setting-item">
+          <label class="toggle-label">
+            <input type="checkbox" id="hideActivity" class="toggle-input">
+            <span class="toggle-slider"></span>
+            <span class="toggle-text">Hide Activity Labels</span>
+          </label>
+          <p class="setting-description">Hide new comment indicators</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p class="status-message" id="statusMessage"></p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

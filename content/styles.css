@@ -1,0 +1,53 @@
+/* Skool Productivity Extension - Content Styles */
+
+/* Hide like counts when enabled */
+body.skool-productivity-hide-likes .styled__LikesCount-sc-e4ns84-3 {
+  display: none !important;
+}
+
+/* Hide comment counts when enabled */
+body.skool-productivity-hide-comments .styled__CommentsCount-sc-e4ns84-4 {
+  display: none !important;
+}
+
+/* Hide notification badge when enabled */
+body.skool-productivity-hide-notifications .styled__NotificationsIconButton-sc-kvqul9-0 {
+  display: none !important;
+}
+
+/* Hide entire post list wrapper when enabled */
+body.skool-productivity-hide-posts .styled__PostListWrapper-sc-pcfnkc-18 {
+  display: none !important;
+}
+
+/* Hide pagination when enabled */
+body.skool-productivity-hide-pagination .styled__DesktopPaginationWrapper-sc-4zz1jl-0 {
+  display: none !important;
+}
+
+/* Hide message/chat button when enabled */
+body.skool-productivity-hide-messages .styled__ChatNotificationsIconButton-sc-14ipnak-0 {
+  display: none !important;
+}
+
+/* Hide chip filters when enabled */
+body.skool-productivity-hide-filters .styled__ChipFilterChips-sc-11yq66p-1 {
+  display: none !important;
+}
+
+/* Hide recent activity labels when enabled */
+body.skool-productivity-hide-activity .styled__RecentActivityLabel-sc-vh0utx-9 {
+  display: none !important;
+}
+
+/* Smooth transitions for better UX */
+.styled__LikesCount-sc-e4ns84-3,
+.styled__CommentsCount-sc-e4ns84-4,
+.styled__NotificationsIconButton-sc-kvqul9-0,
+.styled__PostListWrapper-sc-pcfnkc-18,
+.styled__DesktopPaginationWrapper-sc-4zz1jl-0,
+.styled__ChatNotificationsIconButton-sc-14ipnak-0,
+.styled__ChipFilterChips-sc-11yq66p-1,
+.styled__RecentActivityLabel-sc-vh0utx-9 {
+  transition: opacity 0.2s ease-out;
+}
